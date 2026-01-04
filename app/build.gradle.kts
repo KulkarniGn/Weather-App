@@ -56,4 +56,21 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+
+
+    // Retrofit Core
+    implementation("com.squareup.retrofit2:retrofit:2.10.0") // Check for the latest version
+
+// JSON Converter (Gson example)
+    implementation("com.squareup.retrofit2:converter-gson:2.10.0") // Use the same version as retrofit
+
+// OkHttp logging interceptor (for debugging network requests)
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0") // Check for the latest OkHttp version
+
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.6.2")
+
+    implementation("androidx.compose.runtime:runtime:1.10.0")
+    implementation("androidx.compose.runtime:runtime-livedata:1.10.0")
+    implementation("io.coil-kt:coil-compose:2.6.0")
 }
